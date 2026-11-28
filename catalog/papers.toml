@@ -1191,15 +1191,15 @@ root = "Mcalign2"
 status = "todo"
 
 [[paper]]
-id = "leonid2006"
+id = "chindelevitch2006"
 family = 2
 order = 35
-authors = "Leonid et al."
+authors = "Chindelevitch et al."
 year = "2006"
 title = "ON THE INFERENCE OF PARSIMONIOUS INDEL EVOLUTIONARY SCENARIOS"
 url = "https://doi.org/10.1142/s0219720006002168"
 kind = "method"
-root = "Leonid2006"
+root = "Chindelevitch2006"
 status = "todo"
 
 [[paper]]
@@ -1977,15 +1977,15 @@ root = "Gotoh1996"
 status = "todo"
 
 [[paper]]
-id = "tetsuo1997"
+id = "shibuya1997"
 family = 3
 order = 23
-authors = "Tetsuo, Hiroshi"
+authors = "Shibuya, Imai"
 year = "1997"
 title = "New Flexible Approaches for Multiple Sequence Alignment"
 url = "https://doi.org/10.1089/cmb.1997.4.385"
 kind = "method"
-root = "Tetsuo1997"
+root = "Shibuya1997"
 status = "todo"
 
 [[paper]]
@@ -2208,15 +2208,15 @@ status = "todo"
 starred = true
 
 [[paper]]
-id = "arun2004"
+id = "konagurthu2004"
 family = 3
 order = 41
-authors = "Arun, James, Peter"
+authors = "Konagurthu, Whisstock, Stuckey"
 year = "2004"
 title = "PROGRESSIVE MULTIPLE ALIGNMENT USING SEQUENCE TRIPLET OPTIMIZATIONS AND THREE-RESIDUE EXCHANGE COSTS"
 url = "https://doi.org/10.1142/s0219720004000831"
 kind = "method"
-root = "Arun2004"
+root = "Konagurthu2004"
 status = "todo"
 
 [[paper]]
@@ -2692,15 +2692,15 @@ root = "Corel2010"
 status = "todo"
 
 [[paper]]
-id = "hongwei2010"
+id = "huo2010"
 family = 3
 order = 80
-authors = "Hong-Wei, Vojislav, Qiao-Luan"
+authors = "Huo, Stojkovic, Xie"
 year = "2010"
 title = "A QUANTUM-INSPIRED GENETIC ALGORITHM BASED ON PROBABILISTIC CODING FOR MULTIPLE SEQUENCE ALIGNMENT"
 url = "https://doi.org/10.1142/s0219720010004549"
 kind = "method"
-root = "Hongwei2010"
+root = "Huo2010"
 status = "todo"
 
 [[paper]]
@@ -2717,15 +2717,15 @@ root = "Dga"
 status = "todo"
 
 [[paper]]
-id = "jin2010"
+id = "zhang2010-exhaustive"
 family = 3
 order = 82
-authors = "Jin, Yuan"
+authors = "Zhang, Zhang"
 year = "2010"
 title = "Exhaustive genetic algorithm based on GC-GM for multiple sequence alignment"
 url = "https://doi.org/10.3724/sp.j.1087.2010.00146"
 kind = "method"
-root = "Jin2010"
+root = "Zhang2010Exhaustive"
 status = "todo"
 
 [[paper]]
@@ -3667,15 +3667,15 @@ root = "Gusfield1994"
 status = "todo"
 
 [[paper]]
-id = "sandeep1995"
+id = "gupta1995-improving"
 family = 4
 order = 24
-authors = "Sandeep, John, Schäffer"
+authors = "Gupta, Kececioglu, Schäffer"
 year = "1995"
 title = "Improving the Practical Space and Time Efficiency of the Shortest-Paths Approach to Sum-of-Pairs Multiple Sequence Alignment"
 url = "https://doi.org/10.1089/cmb.1995.2.459"
 kind = "theory+algorithm"
-root = "Sandeep1995"
+root = "Gupta1995Improving"
 status = "todo"
 
 [[paper]]
@@ -4178,7 +4178,7 @@ status = "todo"
 id = "gudys2012"
 family = 4
 order = 66
-authors = "GudyŚ, Sebastian"
+authors = "Gudyś, Deorowicz"
 year = "2012"
 title = "A PARALLEL ALGORITHM FOR THE CONSTRAINED MULTIPLE SEQUENCE ALIGNMENT PROBLEM DESIGNED FOR GPUs"
 url = "https://doi.org/10.1142/s0129054112500098"
@@ -4480,15 +4480,15 @@ root = "Landan2007"
 status = "todo"
 
 [[paper]]
-id = "giddy2007"
+id = "landan2007-local"
 family = 5
 order = 9
-authors = "Giddy, Dan"
+authors = "Landan, Graur"
 year = "2007"
 title = "LOCAL RELIABILITY MEASURES FROM SETS OF CO-OPTIMAL MULTIPLE SEQUENCE ALIGNMENTS"
 url = "https://doi.org/10.1142/9789812776136_0003"
 kind = "method"
-root = "Giddy2007"
+root = "Landan2007Local"
 status = "todo"
 
 [[paper]]
