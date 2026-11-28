@@ -29,10 +29,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [1. Scalable alignment](#1-scalable-alignment) | 54 | 0 | 0 | 0 | 54 |
 | [2. Statistical alignment](#2-statistical-alignment) | 75 | 0 | 0 | 0 | 75 |
 | [3. Heuristic alignment](#3-heuristic-alignment) | 135 | 0 | 0 | 0 | 135 |
-| [4. Alignment optimization](#4-alignment-optimization) | 82 | 0 | 0 | 0 | 82 |
+| [4. Alignment optimization](#4-alignment-optimization) | 81 | 0 | 0 | 0 | 81 |
 | [5. Alignment quality](#5-alignment-quality) | 40 | 0 | 0 | 0 | 40 |
 | [6. General and specialized alignment](#6-general-and-specialized-alignment) | 44 | 0 | 0 | 0 | 44 |
-| **All** | **430** | **0** | **0** | **0** | **430** |
+| **All** | **429** | **0** | **0** | **0** | **429** |
 
 <!-- END catalog:summary -->
 
@@ -404,7 +404,6 @@ phylogenetic placement and metagenomics in
 - [ ] Marco-Sola et al. (2023), [Optimal Gap-Affine Alignment in O(s) Space](https://doi.org/10.1093/bioinformatics/btad074)
 - [ ] Heineman et al. (2025), [Improved Lower Bounds on the Expected Length of Longest Common Subsequences](https://doi.org/10.1109/ISIT63088.2025.11195592)
 - [ ] Wang, Ino (2026), [RAM-MSA: an anytime memory-bounded method for exact multiple sequence alignment using path finding](https://doi.org/10.1093/bioadv/vbag170)
-- [ ] random-notes contributors (2026), [Sharp local bounds for parametric DNA and protein alignment](https://github.com/vltanh/random-notes/blob/ac6b9c4a5a41109ccebf2f9197caccfc4caaed23/parametric-alignment/paper.tex)
 - [ ] Kanazawa et al. (2026), [Structure-Informed Multiple Sequence Alignment: A Formal Model and Hardness Results](https://arxiv.org/abs/2606.02408)
 
 ### 5. Alignment quality
