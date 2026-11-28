@@ -28,11 +28,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Scalable alignment](#1-scalable-alignment) | 54 | 0 | 0 | 0 | 54 |
 | [2. Statistical alignment](#2-statistical-alignment) | 75 | 0 | 0 | 0 | 75 |
-| [3. Heuristic alignment](#3-heuristic-alignment) | 135 | 0 | 0 | 0 | 135 |
-| [4. Alignment optimization](#4-alignment-optimization) | 81 | 0 | 0 | 0 | 81 |
-| [5. Alignment quality](#5-alignment-quality) | 40 | 0 | 0 | 0 | 40 |
+| [3. Heuristic alignment](#3-heuristic-alignment) | 132 | 0 | 0 | 0 | 132 |
+| [4. Alignment optimization](#4-alignment-optimization) | 79 | 0 | 0 | 0 | 79 |
+| [5. Alignment quality](#5-alignment-quality) | 39 | 0 | 0 | 0 | 39 |
 | [6. General and specialized alignment](#6-general-and-specialized-alignment) | 44 | 0 | 0 | 0 | 44 |
-| **All** | **429** | **0** | **0** | **0** | **429** |
+| **All** | **423** | **0** | **0** | **0** | **423** |
 
 <!-- END catalog:summary -->
 
@@ -269,7 +269,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Corel, Pitschi, Morgenstern (2010), [A min-cut algorithm for the consistency problem in multiple sequence alignment](https://doi.org/10.1093/bioinformatics/btq082)
 - [ ] Huo, Stojkovic, Xie (2010), [A QUANTUM-INSPIRED GENETIC ALGORITHM BASED ON PROBABILISTIC CODING FOR MULTIPLE SEQUENCE ALIGNMENT](https://doi.org/10.1142/s0219720010004549)
 - [ ] Naznin, Sarker, Essam (2010), [DGA: Decomposition with genetic algorithm for multiple sequence alignment](https://doi.org/10.1109/cibcb.2010.5510595)
-- [ ] Zhang, Zhang (2010), [Exhaustive genetic algorithm based on GC-GM for multiple sequence alignment](https://doi.org/10.3724/sp.j.1087.2010.00146)
 - [ ] Liu, Schmidt, Maskell (2010), [MSAProbs: Multiple Sequence Alignment Based on Pair Hidden Markov Models and Partition Function Posterior Probabilities](https://doi.org/10.1093/bioinformatics/btq338)
 - [ ] Botta, Negro (2010), [Multiple Sequence Alignment with Genetic Algorithms](https://doi.org/10.1007/978-3-642-14571-1_15)
 - [ ] Szabó et al. (2010), [Reticular alignment: A progressive corner-cutting method for multiple sequence alignment](https://doi.org/10.1186/1471-2105-11-570)
@@ -280,7 +279,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Hosni, Mokaddem, Elloumi (2012), [A New Progressive Multiple Sequence Alignment Algorithm](https://doi.org/10.1109/dexa.2012.8)
 - [ ] Löytynoja, Vilella, Goldman (2012), [Accurate Extension of Multiple Sequence Alignments Using a Phylogeny-Aware Graph Algorithm](https://doi.org/10.1093/bioinformatics/bts198)
 - [ ] Ortuno et al. (2012), [Optimization of multiple sequence alignment methodologies using a multiobjective evolutionary algorithm based on NSGA-II](https://doi.org/10.1109/cec.2012.6256146)
-- [ ] Tapia, Valdivia, Humari (2012), [Optimizing Multiple Sequence Alignments using Traveling Salesman Problem and Order-based Evolutionary Algorithms](https://www.semanticscholar.org/paper/5cfa39d669b0d9a48bd9fefdccbfe6a3b2c2373f)
 - [ ] Naznin, Sarker, Essam (2012), [Progressive Alignment Method Using Genetic Algorithm for Multiple Sequence Alignment](https://doi.org/10.1109/tevc.2011.2162849)
 - [ ] Divakaran, Mithal, Jain (2013), [A Fast Template Based Heuristic For Global Multiple Sequence Alignment](https://arxiv.org/abs/1302.6030)
 - [ ] Orobitg et al. (2013), [Improving multiple sequence alignment biological accuracy through genetic algorithms](https://doi.org/10.1007/s11227-012-0856-9)
@@ -311,7 +309,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Shi, Zhang (2020), [Component-Based Design and Assembly of Heuristic Multiple Sequence Alignment Algorithms](https://doi.org/10.3389/fgene.2020.00105)
 - [ ] Dabba, Tari, Zouache (2020), [Multiobjective artificial fish swarm algorithm for multiple sequence alignment](https://doi.org/10.1080/03155986.2019.1629782)
 - [ ] Bankapur, Patil (2020), [ProgSIO-MSA: Progressive-based single iterative optimization framework for multiple sequence alignment using an effective scoring system](https://doi.org/10.1142/s0219720020500055)
-- [ ] Zhan et al. (2020), [SpliVert: A Protein Multiple Sequence Alignment Refinement Method Based on Splitting-Splicing Vertically](https://doi.org/10.2174/0929866526666190806143959)
 - [ ] Kumar, Kumar, Nidhya (2020), [WOAMSA: Whale Optimization Algorithm for Multiple Sequence Alignment of Protein Sequence](https://doi.org/10.1007/978-3-030-37218-7_15)
 - [ ] Lebsir, Layeb, Fariza (2021), [A Greedy Clustering Algorithm for Multiple Sequence Alignment](https://doi.org/10.4018/ijcini.20211001.oa41)
 - [ ] Mishra, Singh, Kumar (2021), [An Optimization Approach for Multiple Sequence Alignment using Divide-Conquer and Genetic Algorithm](https://doi.org/10.14569/ijacsa.2021.0120458)
@@ -357,7 +354,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Reinert et al. (1997), [A branch-and-cut algorithm for multiple sequence alignment](https://doi.org/10.1145/267521.267845)
 - [ ] Bafna, Lawler, Pevzner (1997), [Approximation Algorithms for Multiple Sequence Alignment](https://doi.org/10.1016/S0304-3975(97)00023-6)
 - [ ] Stoye, Perrey, Dress (1997), [Improving the divide-and-conquer approach to sum-of-pairs multiple sequence alignment](https://doi.org/10.1016/s0893-9659(97)00013-x)
-- [ ] Lancia (1997), [Optimization Problems in Computational Molecular Biology](https://www.semanticscholar.org/paper/9e408689efd6dcec274ffaaa41cb82a6bc4110f6)
 - [ ] Ravi, Kececioglu (1998), [Approximation algorithms for multiple sequence alignment under a fixed evolutionary tree](https://doi.org/10.1016/s0166-218x(98)00079-1)
 - [ ] Kobayashi, Imai (1998), [Improvement of the A(*) Algorithm for Multiple Sequence Alignment](https://doi.org/10.11234/gi1990.9.120)
 - [ ] Stoye (1998), [Multiple Sequence Alignment with the Divide-and-Conquer Method](https://doi.org/10.1016/S0378-1119(98)00097-3)
@@ -377,7 +373,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] McNaughton et al. (2002), [Memory-efficient A* heuristics for multiple sequence alignment](https://www.semanticscholar.org/paper/ba448830cc5f5813e840c08a99a0aa0a99866cb2)
 - [ ] Althaus et al. (2002), [Multiple sequence alignment with arbitrary gap costs: Computing an optimal solution using polyhedral combinatorics](https://doi.org/10.1093/bioinformatics/18.suppl_2.s4)
 - [ ] Kececioglu, Starrett (2004), [Aligning Alignments Exactly](https://doi.org/10.1145/974614.974626)
-- [ ] Huang, Lu (2004), [MuSiC and MuSiC-ME: Efficient Tools for Multiple Sequence Alignment with Constraints](https://www.semanticscholar.org/paper/403aae56b92cec0f8ab38af479cccb4d3d5451aa)
 - [ ] Pachter, Sturmfels (2004), [Parametric inference for biological sequence analysis](https://doi.org/10.1073/pnas.0406011101)
 - [ ] Fernández-Baca, Seppäläinen, Slutzki (2004), [Parametric multiple sequence alignment and phylogeny construction](https://doi.org/10.1016/s1570-8667(03)00078-9)
 - [ ] Lu, Huang (2005), [A memory-efficient algorithm for multiple sequence alignment with constraints](https://doi.org/10.1093/bioinformatics/bth468)
@@ -416,7 +411,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Raghava et al. (2003), [OXBench: A benchmark for evaluation of protein multiple sequence alignment accuracy](https://doi.org/10.1186/1471-2105-4-47)
 - [ ] Thompson et al. (2005), [BAliBASE 3.0: Latest developments of the multiple sequence alignment benchmark](https://doi.org/10.1002/prot.20527)
 - [ ] Ahola et al. (2006), [A statistical score for assessing the quality of multiple sequence alignments](https://doi.org/10.1186/1471-2105-7-484)
-- [ ] Sheneman, Foster (2007), [Eliminating Dynamic Programming Bias in Multiple Sequence Alignment Algorithms](https://www.semanticscholar.org/paper/3b3b283eb6bf7c115e1fa2937d9137f9a6f9dd24)
 - [ ] Landan, Graur (2007), [Heads or Tails: A Simple Reliability Check for Multiple Sequence Alignments](https://doi.org/10.1093/molbev/msm060)
 - [ ] Landan, Graur (2007), [LOCAL RELIABILITY MEASURES FROM SETS OF CO-OPTIMAL MULTIPLE SEQUENCE ALIGNMENTS](https://doi.org/10.1142/9789812776136_0003)
 - [ ] Perrodou et al. (2008), [A new protein linear motif benchmark for multiple sequence alignment software](https://doi.org/10.1186/1471-2105-9-213)

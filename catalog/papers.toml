@@ -4,9 +4,9 @@
 #
 # Started on 2026-11-25 from the maintainer's list. The families, their papers and the order of the
 # papers in each, by year, are those of the maintainer's catalogue of the field (2026-11-28), but
-# for its drafts, which are not published. The citations of the entries made before it were checked
-# against Crossref; the others are the catalogue's. Each formalization records the exact citation in
-# its Phase 0, and corrects the entry here.
+# for its drafts, which are not published, and the works whose paper could not be had. The citations
+# of the entries made before it were checked against Crossref; the others are the catalogue's. Each
+# formalization records the exact citation in its Phase 0, and corrects the entry here.
 #
 # Fields of a paper:
 #   id          the repository is lean4-<id>: the method's name in lower case when the paper names
@@ -2717,21 +2717,9 @@ root = "Dga"
 status = "todo"
 
 [[paper]]
-id = "zhang2010-exhaustive"
-family = 3
-order = 82
-authors = "Zhang, Zhang"
-year = "2010"
-title = "Exhaustive genetic algorithm based on GC-GM for multiple sequence alignment"
-url = "https://doi.org/10.3724/sp.j.1087.2010.00146"
-kind = "method"
-root = "Zhang2010Exhaustive"
-status = "todo"
-
-[[paper]]
 id = "msaprobs"
 family = 3
-order = 83
+order = 82
 short = "MSAProbs"
 authors = "Liu, Schmidt, Maskell"
 year = "2010"
@@ -2744,7 +2732,7 @@ status = "todo"
 [[paper]]
 id = "botta2010"
 family = 3
-order = 84
+order = 83
 authors = "Botta, Negro"
 year = "2010"
 title = "Multiple Sequence Alignment with Genetic Algorithms"
@@ -2756,7 +2744,7 @@ status = "todo"
 [[paper]]
 id = "szabo2010"
 family = 3
-order = 85
+order = 84
 authors = "Szabó et al."
 year = "2010"
 title = "Reticular alignment: A progressive corner-cutting method for multiple sequence alignment"
@@ -2768,7 +2756,7 @@ status = "todo"
 [[paper]]
 id = "naznin2010-hybrid"
 family = 3
-order = 86
+order = 85
 authors = "Naznin et al."
 year = "2010"
 title = "Two Hybrid Algorithms for Multiple Sequence Alignment"
@@ -2780,7 +2768,7 @@ status = "todo"
 [[paper]]
 id = "jagadamba2011"
 family = 3
-order = 87
+order = 86
 authors = "Jagadamba et al."
 year = "2011"
 title = "An improved algorithm for Multiple Sequence Alignment using Particle Swarm Optimization"
@@ -2792,7 +2780,7 @@ status = "todo"
 [[paper]]
 id = "cutello2011"
 family = 3
-order = 88
+order = 87
 authors = "Cutello et al."
 year = "2011"
 title = "Protein multiple sequence alignment by hybrid bio-inspired algorithms"
@@ -2804,7 +2792,7 @@ status = "todo"
 [[paper]]
 id = "naznin2011"
 family = 3
-order = 89
+order = 88
 authors = "Naznin, Sarker, Essam"
 year = "2011"
 title = "Vertical decomposition with Genetic Algorithm for Multiple Sequence Alignment"
@@ -2816,7 +2804,7 @@ status = "todo"
 [[paper]]
 id = "hosni2012"
 family = 3
-order = 90
+order = 89
 authors = "Hosni, Mokaddem, Elloumi"
 year = "2012"
 title = "A New Progressive Multiple Sequence Alignment Algorithm"
@@ -2828,7 +2816,7 @@ status = "todo"
 [[paper]]
 id = "pagan"
 family = 3
-order = 91
+order = 90
 short = "PAGAN"
 authors = "Löytynoja, Vilella, Goldman"
 year = "2012"
@@ -2841,7 +2829,7 @@ status = "todo"
 [[paper]]
 id = "ortuno2012"
 family = 3
-order = 92
+order = 91
 authors = "Ortuno et al."
 year = "2012"
 title = "Optimization of multiple sequence alignment methodologies using a multiobjective evolutionary algorithm based on NSGA-II"
@@ -2851,21 +2839,9 @@ root = "Ortuno2012"
 status = "todo"
 
 [[paper]]
-id = "tapia2012"
-family = 3
-order = 93
-authors = "Tapia, Valdivia, Humari"
-year = "2012"
-title = "Optimizing Multiple Sequence Alignments using Traveling Salesman Problem and Order-based Evolutionary Algorithms"
-url = "https://www.semanticscholar.org/paper/5cfa39d669b0d9a48bd9fefdccbfe6a3b2c2373f"
-kind = "method"
-root = "Tapia2012"
-status = "todo"
-
-[[paper]]
 id = "naznin2012"
 family = 3
-order = 94
+order = 92
 authors = "Naznin, Sarker, Essam"
 year = "2012"
 title = "Progressive Alignment Method Using Genetic Algorithm for Multiple Sequence Alignment"
@@ -2877,7 +2853,7 @@ status = "todo"
 [[paper]]
 id = "divakaran2013"
 family = 3
-order = 95
+order = 93
 authors = "Divakaran, Mithal, Jain"
 year = "2013"
 title = "A Fast Template Based Heuristic For Global Multiple Sequence Alignment"
@@ -2889,7 +2865,7 @@ status = "todo"
 [[paper]]
 id = "orobitg2013-improving"
 family = 3
-order = 96
+order = 94
 authors = "Orobitg et al."
 year = "2013"
 title = "Improving multiple sequence alignment biological accuracy through genetic algorithms"
@@ -2901,7 +2877,7 @@ status = "todo"
 [[paper]]
 id = "mafft7"
 family = 3
-order = 97
+order = 95
 short = "MAFFT 7"
 authors = "Katoh, Standley"
 year = "2013"
@@ -2915,7 +2891,7 @@ builds_on = ["mafft"]
 [[paper]]
 id = "mokaddeml2013"
 family = 3
-order = 98
+order = 96
 authors = "Mokaddeml, Elloumi"
 year = "2013"
 title = "Motalign: A Multiple Sequence Alignment Algorithm Based on a New Distance and a New Score Function"
@@ -2927,7 +2903,7 @@ status = "todo"
 [[paper]]
 id = "ortuno2013-optimizing"
 family = 3
-order = 99
+order = 97
 authors = "Ortuño et al."
 year = "2013"
 title = "Optimizing multiple sequence alignments using a genetic algorithm based on three objectives: structural information, non-gaps percentage and totally conserved columns"
@@ -2939,7 +2915,7 @@ status = "todo"
 [[paper]]
 id = "soto2014"
 family = 3
-order = 100
+order = 98
 authors = "Soto, Becerra"
 year = "2014"
 title = "A Multi-Objective Evolutionary Algorithm for Improving Multiple Sequence Alignments"
@@ -2951,7 +2927,7 @@ status = "todo"
 [[paper]]
 id = "kartous2014"
 family = 3
-order = 101
+order = 99
 authors = "Kartous, Layeb, Chikhi"
 year = "2014"
 title = "A New Quantum Cuckoo Search Algorithm for Multiple Sequence Alignment"
@@ -2963,7 +2939,7 @@ status = "todo"
 [[paper]]
 id = "deorowicz2014"
 family = 3
-order = 102
+order = 100
 authors = "Deorowicz, Debudaj-Grabysz, Gudyś"
 year = "2014"
 title = "Kalign-LCS - A More Accurate and Faster Variant of Kalign2 Algorithm for the Multiple Sequence Alignment Problem"
@@ -2975,7 +2951,7 @@ status = "todo"
 [[paper]]
 id = "kaya2014"
 family = 3
-order = 103
+order = 101
 authors = "Kaya, Sarhan, Alhajj"
 year = "2014"
 title = "Multiple sequence alignment with affine gap by using multi-objective genetic algorithm"
@@ -2987,7 +2963,7 @@ status = "todo"
 [[paper]]
 id = "lalwani2015"
 family = 3
-order = 104
+order = 102
 authors = "Lalwani, Kumar, Gupta"
 year = "2015"
 title = "A novel two-level particle swarm optimization approach for efficient multiple sequence alignment"
@@ -2999,7 +2975,7 @@ status = "todo"
 [[paper]]
 id = "yao2015"
 family = 3
-order = 105
+order = 103
 authors = "Yao et al."
 year = "2015"
 title = "An algorithm of multiple sequence alignment based on consensus sequence searched by simulated annealing and star alignment"
@@ -3011,7 +2987,7 @@ status = "todo"
 [[paper]]
 id = "kumar2015"
 family = 3
-order = 106
+order = 104
 authors = "Kumar"
 year = "2015"
 title = "An enhanced algorithm for multiple sequence alignment of protein sequences using genetic algorithm"
@@ -3023,7 +2999,7 @@ status = "todo"
 [[paper]]
 id = "cuda-clustalw"
 family = 3
-order = 107
+order = 105
 short = "CUDA ClustalW"
 authors = "Hung et al."
 year = "2015"
@@ -3036,7 +3012,7 @@ status = "todo"
 [[paper]]
 id = "msaindelfr"
 family = 3
-order = 108
+order = 106
 short = "MSAIndelFR"
 authors = "Al-Shatnawi, Ahmad, Swamy"
 year = "2015"
@@ -3049,7 +3025,7 @@ status = "todo"
 [[paper]]
 id = "mehenni2015"
 family = 3
-order = 109
+order = 107
 authors = "Mehenni"
 year = "2015"
 title = "Multiple Guide Trees in a Tabu Search Algorithm for the Multiple Sequence Alignment Problem"
@@ -3061,7 +3037,7 @@ status = "todo"
 [[paper]]
 id = "zemali2016"
 family = 3
-order = 110
+order = 108
 authors = "Zemali, Boukra"
 year = "2016"
 title = "A new hybrid bio-inspired approach to resolve the multiple sequence alignment problem"
@@ -3073,7 +3049,7 @@ status = "todo"
 [[paper]]
 id = "zhu2016-novel"
 family = 3
-order = 111
+order = 109
 authors = "Zhu, He, Jia"
 year = "2016"
 title = "A Novel Approach to Multiple Sequence Alignment Using Multiobjective Evolutionary Algorithm Based on Decomposition"
@@ -3085,7 +3061,7 @@ status = "todo"
 [[paper]]
 id = "rani2016"
 family = 3
-order = 112
+order = 110
 authors = "Rani, Ramyachitra"
 year = "2016"
 title = "Multiple sequence alignment using multi-objective based bacterial foraging optimization algorithm"
@@ -3097,7 +3073,7 @@ status = "todo"
 [[paper]]
 id = "tran2017"
 family = 3
-order = 113
+order = 111
 authors = "Tran, Wallinga"
 year = "2017"
 title = "A Novel Method for Multiple Sequence Alignment Using Morphing Techniques"
@@ -3109,7 +3085,7 @@ status = "todo"
 [[paper]]
 id = "chaabane2017"
 family = 3
-order = 114
+order = 112
 authors = "Chaabane, Abdelouahab"
 year = "2017"
 title = "Aligning Multiple Sequences Using an Improved Tabu Search Algorithm"
@@ -3121,7 +3097,7 @@ status = "todo"
 [[paper]]
 id = "yadav2017"
 family = 3
-order = 115
+order = 113
 authors = "Yadav, Banka"
 year = "2017"
 title = "An Improved Chemical Reaction-Based Approach for Multiple Sequence Alignment"
@@ -3133,7 +3109,7 @@ status = "todo"
 [[paper]]
 id = "rani2017"
 family = 3
-order = 116
+order = 114
 authors = "Rani, Ramyachitra"
 year = "2017"
 title = "Application of genetic algorithm by influencing the crossover parameters for multiple sequence alignment"
@@ -3145,7 +3121,7 @@ status = "todo"
 [[paper]]
 id = "mokaddem2018"
 family = 3
-order = 117
+order = 115
 authors = "Mokaddem, Bel Haj, Elloumi"
 year = "2018"
 title = "Pro-malign: Multiple Sequence Alignment Algorithm using Approached Profile"
@@ -3157,7 +3133,7 @@ status = "todo"
 [[paper]]
 id = "chatterjee2019"
 family = 3
-order = 118
+order = 116
 authors = "Chatterjee et al."
 year = "2019"
 title = "A hybrid genetic algorithm with chemical reaction optimization for multiple sequence alignment"
@@ -3169,7 +3145,7 @@ status = "todo"
 [[paper]]
 id = "refin-align"
 family = 3
-order = 119
+order = 117
 short = "Refin-Align"
 authors = "Mokaddem, Bel Hadj, Elloumi"
 year = "2019"
@@ -3182,7 +3158,7 @@ status = "todo"
 [[paper]]
 id = "chowdhury2020"
 family = 3
-order = 120
+order = 118
 authors = "Chowdhury, Garai"
 year = "2020"
 title = "A bi-objective function optimization approach for multiple sequence alignment using genetic algorithm"
@@ -3194,7 +3170,7 @@ status = "todo"
 [[paper]]
 id = "shi2020"
 family = 3
-order = 121
+order = 119
 authors = "Shi, Zhang"
 year = "2020"
 title = "Component-Based Design and Assembly of Heuristic Multiple Sequence Alignment Algorithms"
@@ -3206,7 +3182,7 @@ status = "todo"
 [[paper]]
 id = "dabba2020"
 family = 3
-order = 122
+order = 120
 authors = "Dabba, Tari, Zouache"
 year = "2020"
 title = "Multiobjective artificial fish swarm algorithm for multiple sequence alignment"
@@ -3218,7 +3194,7 @@ status = "todo"
 [[paper]]
 id = "progsio-msa"
 family = 3
-order = 123
+order = 121
 short = "ProgSIO-MSA"
 authors = "Bankapur, Patil"
 year = "2020"
@@ -3229,22 +3205,9 @@ root = "ProgsioMsa"
 status = "todo"
 
 [[paper]]
-id = "splivert"
-family = 3
-order = 124
-short = "SpliVert"
-authors = "Zhan et al."
-year = "2020"
-title = "SpliVert: A Protein Multiple Sequence Alignment Refinement Method Based on Splitting-Splicing Vertically"
-url = "https://doi.org/10.2174/0929866526666190806143959"
-kind = "method"
-root = "Splivert"
-status = "todo"
-
-[[paper]]
 id = "woamsa"
 family = 3
-order = 125
+order = 122
 short = "WOAMSA"
 authors = "Kumar, Kumar, Nidhya"
 year = "2020"
@@ -3257,7 +3220,7 @@ status = "todo"
 [[paper]]
 id = "lebsir2021"
 family = 3
-order = 126
+order = 123
 authors = "Lebsir, Layeb, Fariza"
 year = "2021"
 title = "A Greedy Clustering Algorithm for Multiple Sequence Alignment"
@@ -3269,7 +3232,7 @@ status = "todo"
 [[paper]]
 id = "mishra2021"
 family = 3
-order = 127
+order = 124
 authors = "Mishra, Singh, Kumar"
 year = "2021"
 title = "An Optimization Approach for Multiple Sequence Alignment using Divide-Conquer and Genetic Algorithm"
@@ -3281,7 +3244,7 @@ status = "todo"
 [[paper]]
 id = "lakhani2021"
 family = 3
-order = 128
+order = 125
 authors = "Lakhani et al."
 year = "2021"
 title = "Multiple Sequence Alignment Algorithm Using Adaptive Evolutionary Clustering"
@@ -3293,7 +3256,7 @@ status = "todo"
 [[paper]]
 id = "paruchuri2022"
 family = 3
-order = 129
+order = 126
 authors = "Paruchuri, Kancharla, Dara"
 year = "2022"
 title = "An Improved Chemical Reaction Optimization Approach for Solving Multiple Sequence Alignment Problem"
@@ -3305,7 +3268,7 @@ status = "todo"
 [[paper]]
 id = "lajevardy2022"
 family = 3
-order = 130
+order = 127
 authors = "Lajevardy, Kargari"
 year = "2022"
 title = "Developing new genetic algorithm based on integer programming for multiple sequence alignment"
@@ -3317,7 +3280,7 @@ status = "todo"
 [[paper]]
 id = "zhang2022"
 family = 3
-order = 131
+order = 128
 authors = "Zhang et al."
 year = "2022"
 title = "Multiple Sequence Alignment based on deep Q network with negative feedback policy"
@@ -3329,7 +3292,7 @@ status = "todo"
 [[paper]]
 id = "muscle5"
 family = 3
-order = 132
+order = 129
 short = "Muscle5"
 authors = "Edgar"
 year = "2022"
@@ -3342,7 +3305,7 @@ status = "todo"
 [[paper]]
 id = "zhu2025-multiobjective"
 family = 3
-order = 133
+order = 130
 authors = "Zhu, Zhang, Yang"
 year = "2025"
 title = "Multi-Objective Optimization-Based Multiple Sequence Alignment Algorithm"
@@ -3354,7 +3317,7 @@ status = "todo"
 [[paper]]
 id = "park2026"
 family = 3
-order = 134
+order = 131
 authors = "Park, Kim, Huh"
 year = "2026"
 title = "Minimum evolution molecular clock: quantum annealing for guide tree construction in multiple sequence alignment."
@@ -3366,7 +3329,7 @@ status = "todo"
 [[paper]]
 id = "musals"
 family = 3
-order = 135
+order = 132
 short = "MuSAlS"
 authors = "Light et al."
 year = "2026"
@@ -3763,21 +3726,9 @@ root = "Stoye1997"
 status = "todo"
 
 [[paper]]
-id = "lancia1997"
-family = 4
-order = 32
-authors = "Lancia"
-year = "1997"
-title = "Optimization Problems in Computational Molecular Biology"
-url = "https://www.semanticscholar.org/paper/9e408689efd6dcec274ffaaa41cb82a6bc4110f6"
-kind = "method"
-root = "Lancia1997"
-status = "todo"
-
-[[paper]]
 id = "ravi1998"
 family = 4
-order = 33
+order = 32
 authors = "Ravi, Kececioglu"
 year = "1998"
 title = "Approximation algorithms for multiple sequence alignment under a fixed evolutionary tree"
@@ -3789,7 +3740,7 @@ status = "todo"
 [[paper]]
 id = "kobayashi1998"
 family = 4
-order = 34
+order = 33
 authors = "Kobayashi, Imai"
 year = "1998"
 title = "Improvement of the A(*) Algorithm for Multiple Sequence Alignment"
@@ -3801,7 +3752,7 @@ status = "todo"
 [[paper]]
 id = "stoye1998"
 family = 4
-order = 35
+order = 34
 authors = "Stoye"
 year = "1998"
 title = "Multiple Sequence Alignment with the Divide-and-Conquer Method"
@@ -3813,7 +3764,7 @@ status = "todo"
 [[paper]]
 id = "myers1999"
 family = 4
-order = 36
+order = 35
 authors = "Myers"
 year = "1999"
 title = "A Fast Bit-Vector Algorithm for Approximate String Matching Based on Dynamic Programming"
@@ -3825,7 +3776,7 @@ status = "todo"
 [[paper]]
 id = "durand1999"
 family = 4
-order = 37
+order = 36
 authors = "Durand"
 year = "1999"
 title = "A new look at tree models for multiple sequence alignment"
@@ -3837,7 +3788,7 @@ status = "todo"
 [[paper]]
 id = "morgenstern1999"
 family = 4
-order = 38
+order = 37
 authors = "Morgenstern, Stoye, Dress"
 year = "1999"
 title = "Consistent Equivalence Relations: A Set-Theoretical Framework for Multiple Sequence Alignment"
@@ -3849,7 +3800,7 @@ status = "todo"
 [[paper]]
 id = "ikeda1999"
 family = 4
-order = 39
+order = 38
 authors = "Ikeda, Imai"
 year = "1999"
 title = "Enhanced A∗ algorithms for multiple alignments: optimal alignments for several sequences and k-opt approximate alignments for large cases"
@@ -3861,7 +3812,7 @@ status = "todo"
 [[paper]]
 id = "gestalt"
 family = 4
-order = 40
+order = 39
 short = "GESTALT"
 authors = "Lancia, Ravi"
 year = "1999"
@@ -3874,7 +3825,7 @@ status = "todo"
 [[paper]]
 id = "morgenstern2000"
 family = 4
-order = 41
+order = 40
 authors = "Morgenstern"
 year = "2000"
 title = "A space-efficient algorithm for aligning large genomic sequences"
@@ -3886,7 +3837,7 @@ status = "todo"
 [[paper]]
 id = "reinert2000"
 family = 4
-order = 42
+order = 41
 authors = "Reinert, Stoye, Will"
 year = "2000"
 title = "An iterative method for faster sum-of-pairs multiple sequence alignment"
@@ -3898,7 +3849,7 @@ status = "todo"
 [[paper]]
 id = "akutsu2000"
 family = 4
-order = 43
+order = 42
 authors = "Akutsu, Arimura, Shimozono"
 year = "2000"
 title = "On approximation algorithms for local multiple alignment"
@@ -3910,7 +3861,7 @@ status = "todo"
 [[paper]]
 id = "lermen2000"
 family = 4
-order = 44
+order = 43
 authors = "Lermen, Reinert"
 year = "2000"
 title = "The Practical Use of the A * Algorithm for Exact Multiple Sequence Alignment"
@@ -3922,7 +3873,7 @@ status = "todo"
 [[paper]]
 id = "dewey2001"
 family = 4
-order = 45
+order = 44
 authors = "Dewey"
 year = "2001"
 title = "A Sequence Alignment Algorithm with an Arbitrary Gap Penalty Function"
@@ -3934,7 +3885,7 @@ status = "todo"
 [[paper]]
 id = "just2001"
 family = 4
-order = 46
+order = 45
 authors = "Just"
 year = "2001"
 title = "Computational complexity of multiple sequence alignment with SP-score."
@@ -3946,7 +3897,7 @@ status = "todo"
 [[paper]]
 id = "bonizzoni2001"
 family = 4
-order = 47
+order = 46
 authors = "Bonizzoni, Vedova"
 year = "2001"
 title = "The complexity of multiple sequence alignment with SP-score that is a metric"
@@ -3958,7 +3909,7 @@ status = "todo"
 [[paper]]
 id = "fernandezbaca2002"
 family = 4
-order = 48
+order = 47
 authors = "Fernández-Baca, Seppäläinen, Slutzki"
 year = "2002"
 title = "Bounds for parametric sequence comparison"
@@ -3970,7 +3921,7 @@ status = "todo"
 [[paper]]
 id = "mcnaughton2002"
 family = 4
-order = 49
+order = 48
 authors = "McNaughton et al."
 year = "2002"
 title = "Memory-efficient A* heuristics for multiple sequence alignment"
@@ -3982,7 +3933,7 @@ status = "todo"
 [[paper]]
 id = "althaus2002"
 family = 4
-order = 50
+order = 49
 authors = "Althaus et al."
 year = "2002"
 title = "Multiple sequence alignment with arbitrary gap costs: Computing an optimal solution using polyhedral combinatorics"
@@ -3994,7 +3945,7 @@ status = "todo"
 [[paper]]
 id = "kececioglu2004"
 family = 4
-order = 51
+order = 50
 authors = "Kececioglu, Starrett"
 year = "2004"
 title = "Aligning Alignments Exactly"
@@ -4004,22 +3955,9 @@ root = "Kececioglu2004"
 status = "todo"
 
 [[paper]]
-id = "music"
-family = 4
-order = 52
-short = "MuSiC"
-authors = "Huang, Lu"
-year = "2004"
-title = "MuSiC and MuSiC-ME: Efficient Tools for Multiple Sequence Alignment with Constraints"
-url = "https://www.semanticscholar.org/paper/403aae56b92cec0f8ab38af479cccb4d3d5451aa"
-kind = "method"
-root = "Music"
-status = "todo"
-
-[[paper]]
 id = "pachter2004-parametric"
 family = 4
-order = 53
+order = 51
 authors = "Pachter, Sturmfels"
 year = "2004"
 title = "Parametric inference for biological sequence analysis"
@@ -4031,7 +3969,7 @@ status = "todo"
 [[paper]]
 id = "fernandezbaca2004"
 family = 4
-order = 54
+order = 52
 authors = "Fernández-Baca, Seppäläinen, Slutzki"
 year = "2004"
 title = "Parametric multiple sequence alignment and phylogeny construction"
@@ -4043,7 +3981,7 @@ status = "todo"
 [[paper]]
 id = "lu2005"
 family = 4
-order = 55
+order = 53
 authors = "Lu, Huang"
 year = "2005"
 title = "A memory-efficient algorithm for multiple sequence alignment with constraints"
@@ -4055,7 +3993,7 @@ status = "todo"
 [[paper]]
 id = "bilu2006"
 family = 4
-order = 56
+order = 54
 authors = "Bilu, Agarwal, Kolodny"
 year = "2006"
 title = "Faster Algorithms for Optimal Multiple Sequence Alignment Based on Pairwise Comparisons"
@@ -4067,7 +4005,7 @@ status = "todo"
 [[paper]]
 id = "konagurthu2006"
 family = 4
-order = 57
+order = 55
 authors = "Konagurthu, Stuckey"
 year = "2006"
 title = "Optimal Sum-of-Pairs Multiple Sequence Alignment Using Incremental Carrillo and Lipman Bounds"
@@ -4079,7 +4017,7 @@ status = "todo"
 [[paper]]
 id = "dewey2006"
 family = 4
-order = 58
+order = 56
 authors = "Dewey et al."
 year = "2006"
 title = "Parametric Alignment of Drosophila Genomes"
@@ -4091,7 +4029,7 @@ status = "todo"
 [[paper]]
 id = "chen2006-partitioned"
 family = 4
-order = 59
+order = 57
 authors = "Chen et al."
 year = "2006"
 title = "Partitioned optimization algorithms for multiple sequence alignment"
@@ -4103,7 +4041,7 @@ status = "todo"
 [[paper]]
 id = "elias2006"
 family = 4
-order = 60
+order = 58
 authors = "Elias"
 year = "2006"
 title = "Settling the Intractability of Multiple Alignment"
@@ -4116,7 +4054,7 @@ starred = true
 [[paper]]
 id = "richer2007"
 family = 4
-order = 61
+order = 59
 authors = "Richer, Derrien, Hao"
 year = "2007"
 title = "A New Dynamic Programming Algorithm for Multiple Sequence Alignment"
@@ -4128,7 +4066,7 @@ status = "todo"
 [[paper]]
 id = "colbourn2007"
 family = 4
-order = 62
+order = 60
 authors = "Colbourn, Kumar"
 year = "2007"
 title = "Lower bounds on multiple sequence alignment using exact 3-way alignment"
@@ -4140,7 +4078,7 @@ status = "todo"
 [[paper]]
 id = "vinzant2009"
 family = 4
-order = 63
+order = 61
 authors = "Vinzant"
 year = "2009"
 title = "Lower bounds for optimal alignments of binary sequences"
@@ -4152,7 +4090,7 @@ status = "todo"
 [[paper]]
 id = "lember2009"
 family = 4
-order = 64
+order = 62
 authors = "Lember, Matzinger"
 year = "2009"
 title = "Standard deviation of the longest common subsequence"
@@ -4164,7 +4102,7 @@ status = "todo"
 [[paper]]
 id = "poy4"
 family = 4
-order = 65
+order = 63
 short = "POY 4"
 authors = "Varón, Vinh, Wheeler"
 year = "2010"
@@ -4177,7 +4115,7 @@ status = "todo"
 [[paper]]
 id = "gudys2012"
 family = 4
-order = 66
+order = 64
 authors = "Gudyś, Deorowicz"
 year = "2012"
 title = "A PARALLEL ALGORITHM FOR THE CONSTRAINED MULTIPLE SEQUENCE ALIGNMENT PROBLEM DESIGNED FOR GPUs"
@@ -4189,7 +4127,7 @@ status = "todo"
 [[paper]]
 id = "liu2012"
 family = 4
-order = 67
+order = 65
 authors = "Liu, Warnow"
 year = "2012"
 title = "Treelength Optimization for Phylogeny Estimation"
@@ -4201,7 +4139,7 @@ status = "todo"
 [[paper]]
 id = "fogsaa"
 family = 4
-order = 68
+order = 66
 short = "FOGSAA"
 authors = "Chakraborty, Bandyopadhyay"
 year = "2013"
@@ -4214,7 +4152,7 @@ status = "todo"
 [[paper]]
 id = "bitpal"
 family = 4
-order = 69
+order = 67
 short = "BitPAl"
 authors = "Loving, Hernandez, Benson"
 year = "2014"
@@ -4227,7 +4165,7 @@ status = "todo"
 [[paper]]
 id = "backurs2015"
 family = 4
-order = 70
+order = 68
 authors = "Backurs, Indyk"
 year = "2015"
 title = "Edit Distance Cannot Be Computed in Strongly Subquadratic Time (Unless SETH Is False)"
@@ -4239,7 +4177,7 @@ status = "todo"
 [[paper]]
 id = "abboud2015"
 family = 4
-order = 71
+order = 69
 authors = "Abboud, Backurs, Williams"
 year = "2015"
 title = "Tight Hardness Results for LCS and Other Sequence Similarity Measures"
@@ -4251,7 +4189,7 @@ status = "todo"
 [[paper]]
 id = "ranwez2016"
 family = 4
-order = 72
+order = 70
 authors = "Ranwez"
 year = "2016"
 title = "Two Simple and Efficient Algorithms to Compute the SP-Score Objective Function of a Multiple Sequence Alignment"
@@ -4263,7 +4201,7 @@ status = "todo"
 [[paper]]
 id = "hosseininasab2020"
 family = 4
-order = 73
+order = 71
 authors = "Hosseininasab, van Hoeve"
 year = "2020"
 title = "Exact Multiple Sequence Alignment by Synchronized Decision Diagrams"
@@ -4275,7 +4213,7 @@ status = "todo"
 [[paper]]
 id = "araujo2021"
 family = 4
-order = 74
+order = 72
 authors = "Araújo et al."
 year = "2021"
 title = "Algorithms for normalized multiple sequence alignments"
@@ -4287,7 +4225,7 @@ status = "todo"
 [[paper]]
 id = "wfa"
 family = 4
-order = 75
+order = 73
 short = "WFA"
 authors = "Marco-Sola et al."
 year = "2021"
@@ -4300,7 +4238,7 @@ status = "todo"
 [[paper]]
 id = "chien2022"
 family = 4
-order = 76
+order = 74
 authors = "Chien et al."
 year = "2022"
 title = "Traceback Memory Reduction for Three-Sequence Alignment Algorithm with Affine Gap Models"
@@ -4312,7 +4250,7 @@ status = "todo"
 [[paper]]
 id = "caucchiolo2023"
 family = 4
-order = 77
+order = 75
 authors = "Caucchiolo, Cicalese"
 year = "2023"
 title = "Hardness and approximation of multiple sequence alignment with column score"
@@ -4324,7 +4262,7 @@ status = "todo"
 [[paper]]
 id = "marcosola2023"
 family = 4
-order = 78
+order = 76
 short = "BiWFA"
 authors = "Marco-Sola et al."
 year = "2023"
@@ -4338,7 +4276,7 @@ builds_on = ["wfa"]
 [[paper]]
 id = "heineman2025"
 family = 4
-order = 79
+order = 77
 authors = "Heineman et al."
 year = "2025"
 title = "Improved Lower Bounds on the Expected Length of Longest Common Subsequences"
@@ -4350,7 +4288,7 @@ status = "todo"
 [[paper]]
 id = "ram-msa"
 family = 4
-order = 80
+order = 78
 short = "RAM-MSA"
 authors = "Wang, Ino"
 year = "2026"
@@ -4363,7 +4301,7 @@ status = "todo"
 [[paper]]
 id = "kanazawa2026"
 family = 4
-order = 81
+order = 79
 authors = "Kanazawa et al."
 year = "2026"
 title = "Structure-Informed Multiple Sequence Alignment: A Formal Model and Hardness Results"
@@ -4456,21 +4394,9 @@ root = "Ahola2006"
 status = "todo"
 
 [[paper]]
-id = "sheneman2007"
-family = 5
-order = 7
-authors = "Sheneman, Foster"
-year = "2007"
-title = "Eliminating Dynamic Programming Bias in Multiple Sequence Alignment Algorithms"
-url = "https://www.semanticscholar.org/paper/3b3b283eb6bf7c115e1fa2937d9137f9a6f9dd24"
-kind = "method"
-root = "Sheneman2007"
-status = "todo"
-
-[[paper]]
 id = "landan2007"
 family = 5
-order = 8
+order = 7
 authors = "Landan, Graur"
 year = "2007"
 title = "Heads or Tails: A Simple Reliability Check for Multiple Sequence Alignments"
@@ -4482,7 +4408,7 @@ status = "todo"
 [[paper]]
 id = "landan2007-local"
 family = 5
-order = 9
+order = 8
 authors = "Landan, Graur"
 year = "2007"
 title = "LOCAL RELIABILITY MEASURES FROM SETS OF CO-OPTIMAL MULTIPLE SEQUENCE ALIGNMENTS"
@@ -4494,7 +4420,7 @@ status = "todo"
 [[paper]]
 id = "perrodou2008"
 family = 5
-order = 10
+order = 9
 authors = "Perrodou et al."
 year = "2008"
 title = "A new protein linear motif benchmark for multiple sequence alignment software"
@@ -4506,7 +4432,7 @@ status = "todo"
 [[paper]]
 id = "dress2008"
 family = 5
-order = 11
+order = 10
 authors = "Dress et al."
 year = "2008"
 title = "Noisy: Identification of problematic columns in multiple sequence alignments"
@@ -4518,7 +4444,7 @@ status = "todo"
 [[paper]]
 id = "misof2009"
 family = 5
-order = 12
+order = 11
 short = "ALISCORE"
 authors = "Misof, Misof"
 year = "2009"
@@ -4531,7 +4457,7 @@ status = "todo"
 [[paper]]
 id = "landan2009"
 family = 5
-order = 13
+order = 12
 authors = "Landan, Graur"
 year = "2009"
 title = "Characterization of pairwise and multiple sequence alignment errors"
@@ -4543,7 +4469,7 @@ status = "todo"
 [[paper]]
 id = "trimal"
 family = 5
-order = 14
+order = 13
 short = "trimAl"
 authors = "Capella-Gutiérrez, Silla-Martínez, Gabaldón"
 year = "2009"
@@ -4556,7 +4482,7 @@ status = "todo"
 [[paper]]
 id = "penn2010"
 family = 5
-order = 15
+order = 14
 short = "GUIDANCE"
 authors = "Penn et al."
 year = "2010"
@@ -4569,7 +4495,7 @@ status = "todo"
 [[paper]]
 id = "bmge"
 family = 5
-order = 16
+order = 15
 short = "BMGE"
 authors = "Criscuolo, Gribaldo"
 year = "2010"
@@ -4582,7 +4508,7 @@ status = "todo"
 [[paper]]
 id = "dickson2010"
 family = 5
-order = 17
+order = 16
 authors = "Dickson et al."
 year = "2010"
 title = "Identifying and Seeing beyond Multiple Sequence Alignment Errors Using Intra-Molecular Protein Covariation"
@@ -4594,7 +4520,7 @@ status = "todo"
 [[paper]]
 id = "nguyen2011-scoring"
 family = 5
-order = 18
+order = 17
 authors = "Nguyen, Pan"
 year = "2011"
 title = "An Improved Scoring Method for Protein Residue Conservation and Multiple Sequence Alignment"
@@ -4606,7 +4532,7 @@ status = "todo"
 [[paper]]
 id = "fastsp"
 family = 5
-order = 19
+order = 18
 short = "FastSP"
 authors = "Mirarab, Warnow"
 year = "2011"
@@ -4619,7 +4545,7 @@ status = "todo"
 [[paper]]
 id = "misfits"
 family = 5
-order = 20
+order = 19
 short = "MISFITS"
 authors = "Nguyen, Klaere, von Haeseler"
 year = "2011"
@@ -4632,7 +4558,7 @@ status = "todo"
 [[paper]]
 id = "psar"
 family = 5
-order = 21
+order = 20
 short = "PSAR"
 authors = "Kim, Ma"
 year = "2011"
@@ -4645,7 +4571,7 @@ status = "todo"
 [[paper]]
 id = "zorro"
 family = 5
-order = 22
+order = 21
 short = "ZORRO"
 authors = "Wu, Chatterji, Eisen"
 year = "2012"
@@ -4658,7 +4584,7 @@ status = "todo"
 [[paper]]
 id = "blackburne2012"
 family = 5
-order = 23
+order = 22
 authors = "Blackburne, Whelan"
 year = "2012"
 title = "Measuring the Distance Between Multiple Sequence Alignments"
@@ -4670,7 +4596,7 @@ status = "todo"
 [[paper]]
 id = "kececioglu2013"
 family = 5
-order = 24
+order = 23
 authors = "Kececioglu, DeBlasio"
 year = "2013"
 title = "Accuracy Estimation and Parameter Advising for Protein Multiple Sequence Alignment"
@@ -4682,7 +4608,7 @@ status = "todo"
 [[paper]]
 id = "ortuno2013-predicting"
 family = 5
-order = 25
+order = 24
 authors = "Ortuño et al."
 year = "2013"
 title = "Predicting the accuracy of multiple sequence alignment algorithms by using computational intelligent techniques"
@@ -4694,7 +4620,7 @@ status = "todo"
 [[paper]]
 id = "redelings2014"
 family = 5
-order = 26
+order = 25
 authors = "Redelings"
 year = "2014"
 title = "Erasing Errors Due to Alignment Ambiguity When Estimating Positive Selection"
@@ -4706,7 +4632,7 @@ status = "todo"
 [[paper]]
 id = "psar-align"
 family = 5
-order = 27
+order = 26
 short = "PSAR-Align"
 authors = "Kim, Ma"
 year = "2014"
@@ -4719,7 +4645,7 @@ status = "todo"
 [[paper]]
 id = "tcs"
 family = 5
-order = 28
+order = 27
 short = "TCS"
 authors = "Chang et al."
 year = "2014"
@@ -4732,7 +4658,7 @@ status = "todo"
 [[paper]]
 id = "herman2015"
 family = 5
-order = 29
+order = 28
 authors = "Herman et al."
 year = "2015"
 title = "Efficient representation of uncertainty in multiple sequence alignments using directed acyclic graphs"
@@ -4744,7 +4670,7 @@ status = "todo"
 [[paper]]
 id = "guidance2"
 family = 5
-order = 30
+order = 29
 short = "GUIDANCE2"
 authors = "Sela et al."
 year = "2015"
@@ -4758,7 +4684,7 @@ builds_on = ["penn2010"]
 [[paper]]
 id = "boyce2015"
 family = 5
-order = 31
+order = 30
 authors = "Boyce, Sievers, Higgins"
 year = "2015"
 title = "Instability in Progressive Multiple Sequence Alignment Algorithms"
@@ -4770,7 +4696,7 @@ status = "todo"
 [[paper]]
 id = "katoh2016"
 family = 5
-order = 32
+order = 31
 authors = "Katoh, Standley"
 year = "2016"
 title = "A simple method to control over-alignment in the MAFFT multiple sequence alignment program"
@@ -4782,7 +4708,7 @@ status = "todo"
 [[paper]]
 id = "alignstat"
 family = 5
-order = 33
+order = 32
 short = "AlignStat"
 authors = "Shafee, Cooke"
 year = "2016"
@@ -4795,7 +4721,7 @@ status = "todo"
 [[paper]]
 id = "ezawa2016-characterization"
 family = 5
-order = 34
+order = 33
 authors = "Ezawa"
 year = "2016"
 title = "Characterization of multiple sequence alignment errors using complete-likelihood score and position-shift map"
@@ -4807,7 +4733,7 @@ status = "todo"
 [[paper]]
 id = "clipkit"
 family = 5
-order = 35
+order = 34
 short = "ClipKIT"
 authors = "Steenwyk et al."
 year = "2020"
@@ -4820,7 +4746,7 @@ status = "todo"
 [[paper]]
 id = "quantest2"
 family = 5
-order = 36
+order = 35
 short = "QuanTest2"
 authors = "Sievers, Higgins"
 year = "2020"
@@ -4833,7 +4759,7 @@ status = "todo"
 [[paper]]
 id = "rnacontest"
 family = 5
-order = 37
+order = 36
 short = "RNAconTest"
 authors = "Wright"
 year = "2020"
@@ -4846,7 +4772,7 @@ status = "todo"
 [[paper]]
 id = "perera2021"
 family = 5
-order = 38
+order = 37
 authors = "Perera"
 year = "2021"
 title = "A hybrid algorithm for identifying partially conserved regions in multiple sequence alignment"
@@ -4858,7 +4784,7 @@ status = "todo"
 [[paper]]
 id = "taper"
 family = 5
-order = 39
+order = 38
 short = "TAPER"
 authors = "Zhang et al."
 year = "2021"
@@ -4871,7 +4797,7 @@ status = "todo"
 [[paper]]
 id = "serok2026"
 family = 5
-order = 40
+order = 39
 authors = "Serok et al."
 year = "2026"
 title = "A deep learning–based score to evaluate multiple sequence alignments"
