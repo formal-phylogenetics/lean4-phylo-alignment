@@ -31,6 +31,8 @@
 #               before the paper's inventory; its Phase 1 completes the list here
 #   covered_by  what is already formalized, and where
 #   note        anything else
+#   landmark    true for a landmark of the field, on the maintainer's catalogue's shorter route
+#               through it
 
 [[family]]
 id = 1
@@ -178,6 +180,7 @@ url = "https://doi.org/10.1126/science.1171243"
 kind = "method"
 root = "Sate"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "sample-align-d"
@@ -391,6 +394,7 @@ url = "https://doi.org/10.1089/cmb.2014.0156"
 kind = "method"
 root = "Pasta"
 status = "todo"
+landmark = true
 builds_on = ["sate-ii"]
 
 [[paper]]
@@ -405,6 +409,7 @@ url = "https://doi.org/10.1186/s13059-015-0688-z"
 kind = "method"
 root = "Upp"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "yamada2016"
@@ -773,6 +778,7 @@ url = "https://doi.org/10.1073/pnas.87.6.2264"
 kind = "theory"
 root = "Karlin1990"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "hein1990"
@@ -798,6 +804,7 @@ url = "https://doi.org/10.1007/BF02193625"
 kind = "theory+algorithm"
 root = "Thorne1991"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "thorne1992"
@@ -824,6 +831,7 @@ url = "https://doi.org/10.1006/jmbi.1994.1104"
 kind = "theory+algorithm"
 root = "Krogh1994"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "waterman1994"
@@ -1117,6 +1125,7 @@ url = "https://doi.org/10.1080/10635150590947041"
 kind = "method"
 root = "Redelings2005"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "fleissner2005"
@@ -1429,6 +1438,7 @@ url = "https://doi.org/10.1073/pnas.1220450110"
 kind = "theory+algorithm"
 root = "Pip"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "statalign2"
@@ -1752,6 +1762,7 @@ url = "https://doi.org/10.1007/BF02603120"
 kind = "method"
 root = "Feng1987"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "clustal"
@@ -1864,6 +1875,7 @@ url = "https://doi.org/10.1093/nar/22.22.4673"
 kind = "method"
 root = "ClustalW"
 status = "todo"
+landmark = true
 builds_on = ["clustal"]
 
 [[paper]]
@@ -1987,6 +1999,7 @@ url = "https://doi.org/10.1093/nar/25.24.4876"
 kind = "method"
 root = "Thompson1997"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "brocchieri1998"
@@ -2051,6 +2064,7 @@ url = "https://doi.org/10.1006/jmbi.2000.4042"
 kind = "method"
 root = "TCoffee"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "mafft"
@@ -2064,6 +2078,7 @@ url = "https://doi.org/10.1093/nar/gkf436"
 kind = "method"
 root = "Mafft"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "lee2002"
@@ -2077,6 +2092,7 @@ url = "https://doi.org/10.1093/bioinformatics/18.3.452"
 kind = "theory+algorithm"
 root = "Lee2002"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "lee2003"
@@ -2189,6 +2205,7 @@ url = "https://doi.org/10.1093/nar/gkh340"
 kind = "method"
 root = "Muscle"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "arun2004"
@@ -2327,6 +2344,7 @@ url = "https://doi.org/10.1101/gr.2821705"
 kind = "method"
 root = "ProbCons"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "spem"
@@ -3373,6 +3391,7 @@ url = "https://doi.org/10.1016/0022-2836(70)90057-4"
 kind = "theory+algorithm"
 root = "Needleman1970"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "sankoff1972"
@@ -3409,6 +3428,7 @@ url = "https://doi.org/10.1145/360825.360861"
 kind = "theory+algorithm"
 root = "Hirschberg1975"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "chvatal1975"
@@ -3421,6 +3441,7 @@ url = "https://albuquerque.bioinformatics.uottawa.ca/Papers/JournalPublication/1
 kind = "theory"
 root = "Chvatal1975"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "sankoff1975"
@@ -3457,6 +3478,7 @@ url = "https://doi.org/10.1016/0022-2836(81)90087-5"
 kind = "theory+algorithm"
 root = "Smith1981"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "gotoh1982"
@@ -3469,6 +3491,7 @@ url = "https://doi.org/10.1016/0022-2836(82)90398-9"
 kind = "theory+algorithm"
 root = "Gotoh1982"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "sankoff1983"
@@ -3530,6 +3553,7 @@ url = "https://doi.org/10.1137/0148063"
 kind = "theory+algorithm"
 root = "Carrillo1988"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "altschul1989"
@@ -3566,6 +3590,7 @@ url = "https://doi.org/10.1073/pnas.89.22.10915"
 kind = "method"
 root = "Henikoff1992"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "pevzner1992"
@@ -3602,6 +3627,7 @@ url = "https://doi.org/10.1007/BF02460299"
 kind = "theory+algorithm"
 root = "Gusfield1993"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "kececioglu1993"
@@ -3626,6 +3652,7 @@ url = "https://doi.org/10.1089/cmb.1994.1.337"
 kind = "theory"
 root = "Wang1994"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "gusfield1994"
@@ -4084,6 +4111,7 @@ url = "https://doi.org/10.1089/cmb.2006.13.1323"
 kind = "theory"
 root = "Elias2006"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "richer2007"
@@ -4360,6 +4388,7 @@ url = "https://doi.org/10.1093/bioinformatics/15.1.87"
 kind = "method"
 root = "Balibase"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "castresana2000"
@@ -4373,6 +4402,7 @@ url = "https://doi.org/10.1093/oxfordjournals.molbev.a026334"
 kind = "method"
 root = "Castresana2000"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "cline2002"
@@ -4398,6 +4428,7 @@ url = "https://doi.org/10.1186/1471-2105-4-47"
 kind = "method"
 root = "Oxbench"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "balibase3"
@@ -4936,6 +4967,7 @@ url = "https://doi.org/10.1101/gr.2289704"
 kind = "method"
 root = "Darling2004"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "hochsmann2004"
@@ -5166,6 +5198,7 @@ url = "https://doi.org/10.1093/bioinformatics/btq665"
 kind = "method"
 root = "Angiuoli2010"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "translatorx"
