@@ -29,10 +29,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [1. Scalable alignment](#1-scalable-alignment) | 54 | 0 | 0 | 0 | 54 |
 | [2. Statistical alignment](#2-statistical-alignment) | 75 | 0 | 0 | 0 | 75 |
 | [3. Heuristic alignment](#3-heuristic-alignment) | 132 | 0 | 0 | 0 | 132 |
-| [4. Alignment optimization](#4-alignment-optimization) | 79 | 0 | 0 | 0 | 79 |
+| [4. Alignment optimization](#4-alignment-optimization) | 78 | 0 | 0 | 0 | 78 |
 | [5. Alignment quality](#5-alignment-quality) | 39 | 0 | 0 | 0 | 39 |
 | [6. General and specialized alignment](#6-general-and-specialized-alignment) | 44 | 0 | 0 | 0 | 44 |
-| **All** | **423** | **0** | **0** | **0** | **423** |
+| **All** | **422** | **0** | **0** | **0** | **422** |
 
 <!-- END catalog:summary -->
 
@@ -345,7 +345,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Gusfield (1993), [Efficient Methods for Multiple Sequence Alignment with Guaranteed Error Bounds](https://doi.org/10.1007/BF02460299)
 - [ ] Kececioglu (1993), [The Maximum Weight Trace Problem in Multiple Sequence Alignment](https://doi.org/10.1007/BFb0029800)
 - [ ] ★ Wang, Jiang (1994), [On the Complexity of Multiple Sequence Alignment](https://doi.org/10.1089/cmb.1994.1.337)
-- [ ] Gusfield, Balasubramanian, Naor (1994), [Parametric optimization of sequence alignment](https://doi.org/10.1007/bf01185430)
 - [ ] Gupta, Kececioglu, Schäffer (1995), [Improving the Practical Space and Time Efficiency of the Shortest-Paths Approach to Sum-of-Pairs Multiple Sequence Alignment](https://doi.org/10.1089/cmb.1995.2.459)
 - [ ] Gupta, Kececioglu, Schäffer (1995), [Making the shortest-paths approach to sum-of-pairs multiple sequence alignment more space efficient in practice](https://doi.org/10.1007/3-540-60044-2_39)
 - [ ] Gusfield, Stelling (1996), [Parametric and inverse-parametric sequence alignment with XPARAL](https://doi.org/10.1016/s0076-6879(96)66030-3)
