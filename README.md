@@ -26,13 +26,13 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Scalable alignment](#1-scalable-alignment) | 54 | 0 | 0 | 0 | 54 |
-| [2. Statistical alignment](#2-statistical-alignment) | 76 | 0 | 0 | 0 | 76 |
+| [1. Scalable alignment](#1-scalable-alignment) | 57 | 0 | 0 | 0 | 57 |
+| [2. Statistical alignment](#2-statistical-alignment) | 75 | 0 | 0 | 0 | 75 |
 | [3. Heuristic alignment](#3-heuristic-alignment) | 132 | 0 | 0 | 0 | 132 |
 | [4. Alignment optimization](#4-alignment-optimization) | 78 | 0 | 0 | 0 | 78 |
-| [5. Alignment quality](#5-alignment-quality) | 39 | 0 | 0 | 0 | 39 |
+| [5. Alignment quality](#5-alignment-quality) | 42 | 0 | 0 | 0 | 42 |
 | [6. General and specialized alignment](#6-general-and-specialized-alignment) | 44 | 0 | 0 | 0 | 44 |
-| **All** | **423** | **0** | **0** | **0** | **423** |
+| **All** | **428** | **0** | **0** | **0** | **428** |
 
 <!-- END catalog:summary -->
 
@@ -66,6 +66,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Paten et al. (2009), [Sequence progressive alignment, a framework for practical large-scale probabilistic consistency alignment](https://doi.org/10.1093/bioinformatics/btn630)
 - [ ] Di Tommaso et al. (2010), [Cloud-Coffee: implementation of a parallel consistency-based multiple alignment algorithm in the T-Coffee package and its benchmarking on the Amazon Elastic-Cloud](https://doi.org/10.1093/bioinformatics/btq304)
 - [ ] Blackshields et al. (2010), [Sequence embedding for fast construction of guide trees for multiple sequence alignment](https://doi.org/10.1186/1748-7188-5-21)
+- [ ] Liu, Linder, Warnow (2010), [Multiple sequence alignment: a major challenge to large-scale phylogenetics](https://doi.org/10.1371/currents.rrn1198)
 - [ ] Luo, Zhang, Liang (2011), [A Multigroup Parallel Genetic Algorithm for Multiple Sequence Alignment](https://doi.org/10.1007/978-3-642-23881-9_41)
 - [ ] Berger, Stamatakis (2011), [Aligning Short Reads to Reference Alignments and Trees](https://doi.org/10.1093/bioinformatics/btr320)
 - [ ] Sievers et al. (2011), [Fast, Scalable Generation of High-Quality Protein Multiple Sequence Alignments Using Clustal Omega](https://doi.org/10.1038/msb.2011.75)
@@ -90,10 +91,12 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Rubio-Largo et al. (2018), [Multiobjective characteristic-based framework for very-large multiple sequence alignment](https://doi.org/10.1016/j.asoc.2017.06.022)
 - [ ] Chien et al. (2018), [Three-Dimensional Dynamic Programming Accelerator for Multiple Sequence Alignment](https://doi.org/10.1109/norchip.2018.8573523)
 - [ ] Dong et al. (2018), [VCSRA: A fast and accurate multiple sequence alignment algorithm with a high degree of parallelism](https://doi.org/10.1016/j.jgg.2018.07.004)
+- [ ] Collins, Warnow (2018), [PASTA for proteins](https://doi.org/10.1093/bioinformatics/bty495)
 - [ ] Garriga et al. (2019), [Large Multiple Sequence Alignments with a Root-to-Leaf Regressive Method](https://doi.org/10.1038/s41587-019-0333-6)
 - [ ] Vineetha, Biji, Nair (2019), [SPARK-MSNA: Efficient algorithm on Apache Spark for aligning multiple similar DNA/RNA sequences with supervised learning](https://doi.org/10.1038/s41598-019-42966-5)
 - [ ] Seliem, Hamed, AbouElWafa (2020), [ACCELERATE MULTIPLE SEQUENCE ALIGNMENT BY CLUSTER ALGORITHM USING RECONFIGURABLE HARDWARE](https://doi.org/10.21608/auej.2020.103817)
 - [ ] Lassmann (2020), [Kalign 3: Multiple Sequence Alignment of Large Datasets](https://doi.org/10.1093/bioinformatics/btz795)
+- [ ] Yang, Warnow (2020), [An improved mode of running PASTA](https://doi.org/10.1101/2020.08.30.274217)
 - [ ] Gupta, Zaharias, Warnow (2021), [Accurate Large-Scale Phylogeny-Aware Alignment Using BAli-Phy](https://doi.org/10.1093/bioinformatics/btab555)
 - [ ] Hong et al. (2021), [fastMSA: Accelerating Multiple Sequence Alignment with Dense Retrieval on Protein Language](https://doi.org/10.1101/2021.12.20.473431)
 - [ ] Smirnov, Warnow (2021), [MAGUS: Multiple Sequence Alignment Using Graph Clustering](https://doi.org/10.1093/bioinformatics/btaa992)
@@ -178,7 +181,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Ashkenazy et al. (2017), [SpartaABC: a web server to simulate sequences with indel parameters inferred using an approximate Bayesian computation algorithm](https://doi.org/10.1093/nar/gkx322)
 - [ ] Maiolo et al. (2018), [Progressive Multiple Sequence Alignment with Indel Evolution](https://doi.org/10.1186/s12859-018-2357-1)
 - [ ] Ashkenazy et al. (2019), [Multiple Sequence Alignment Averaging Improves Phylogeny Reconstruction](https://doi.org/10.1093/sysbio/syy036)
-- [ ] Nute, Saleh, Warnow (2019), [Evaluating Statistical Multiple Sequence Alignment in Comparison to Other Alignment Methods on Protein Data Sets](https://doi.org/10.1093/sysbio/syy068)
 - [ ] Holmes (2020), [A Model of Indel Evolution by Finite-State, Continuous-Time Machines](https://doi.org/10.1534/genetics.120.303630)
 - [ ] Maiolo et al. (2020), [Accelerating phylogeny-aware alignment with indel evolution using short time Fourier transform](https://doi.org/10.1093/nargab/lqaa092)
 - [ ] Frith (2020), [How sequence alignment scores correspond to probability models](https://doi.org/10.1093/bioinformatics/btz576)
@@ -415,12 +417,14 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Landan, Graur (2008), [LOCAL RELIABILITY MEASURES FROM SETS OF CO-OPTIMAL MULTIPLE SEQUENCE ALIGNMENTS](https://doi.org/10.1142/9789812776136_0003)
 - [ ] Perrodou et al. (2008), [A new protein linear motif benchmark for multiple sequence alignment software](https://doi.org/10.1186/1471-2105-9-213)
 - [ ] Dress et al. (2008), [Noisy: Identification of problematic columns in multiple sequence alignments](https://doi.org/10.1186/1748-7188-3-7)
+- [ ] Nelesen et al. (2008), [The Effect of the Guide Tree on Multiple Sequence Alignments and Subsequent Phylogenetic Analyses](https://doi.org/10.1142/9789812776136_0004)
 - [ ] Misof, Misof (2009), [A Monte Carlo Approach Successfully Identifies Randomness in Multiple Sequence Alignments: A More Objective Means of Data Exclusion](https://doi.org/10.1093/sysbio/syp006)
 - [ ] Landan, Graur (2009), [Characterization of pairwise and multiple sequence alignment errors](https://doi.org/10.1016/j.gene.2008.05.016)
 - [ ] Capella-Gutiérrez, Silla-Martínez, Gabaldón (2009), [trimAl: A Tool for Automated Alignment Trimming in Large-Scale Phylogenetic Analyses](https://doi.org/10.1093/bioinformatics/btp348)
 - [ ] Penn et al. (2010), [An Alignment Confidence Score Capturing Robustness to Guide Tree Uncertainty](https://doi.org/10.1093/molbev/msq066)
 - [ ] Criscuolo, Gribaldo (2010), [BMGE (Block Mapping and Gathering with Entropy): A New Software for Selection of Phylogenetic Informative Regions from Multiple Sequence Alignments](https://doi.org/10.1186/1471-2148-10-210)
 - [ ] Dickson et al. (2010), [Identifying and Seeing beyond Multiple Sequence Alignment Errors Using Intra-Molecular Protein Covariation](https://doi.org/10.1371/journal.pone.0011082)
+- [ ] Linder et al. (2010), [Benchmark datasets and software for developing and testing methods for large-scale multiple sequence alignment and phylogenetic inference](https://doi.org/10.1371/currents.rrn1195)
 - [ ] Nguyen, Pan (2011), [An Improved Scoring Method for Protein Residue Conservation and Multiple Sequence Alignment](https://doi.org/10.1109/tnb.2011.2179553)
 - [ ] Mirarab, Warnow (2011), [FastSP: Linear Time Calculation of Alignment Accuracy](https://doi.org/10.1093/bioinformatics/btr553)
 - [ ] Nguyen, Klaere, von Haeseler (2011), [MISFITS: Evaluating the Goodness of Fit between a Phylogenetic Model and an Alignment](https://doi.org/10.1093/molbev/msq180)
@@ -438,6 +442,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Katoh, Standley (2016), [A simple method to control over-alignment in the MAFFT multiple sequence alignment program](https://doi.org/10.1093/bioinformatics/btw108)
 - [ ] Shafee, Cooke (2016), [AlignStat: a web-tool and R package for statistical comparison of alternative multiple sequence alignments](https://doi.org/10.1186/s12859-016-1300-6)
 - [ ] Ezawa (2016), [Characterization of multiple sequence alignment errors using complete-likelihood score and position-shift map](https://doi.org/10.1186/s12859-016-0945-5)
+- [ ] Nute, Saleh, Warnow (2019), [Evaluating Statistical Multiple Sequence Alignment in Comparison to Other Alignment Methods on Protein Data Sets](https://doi.org/10.1093/sysbio/syy068)
 - [ ] Steenwyk et al. (2020), [ClipKIT: A Multiple Sequence Alignment Trimming Software for Accurate Phylogenomic Inference](https://doi.org/10.1371/journal.pbio.3001007)
 - [ ] Sievers, Higgins (2020), [QuanTest2: benchmarking multiple sequence alignments using secondary structure prediction](https://doi.org/10.1093/bioinformatics/btz552)
 - [ ] Wright (2020), [RNAconTest: comparing tools for noncoding RNA multiple sequence alignment based on structural consistency](https://doi.org/10.1261/rna.073015.119)
