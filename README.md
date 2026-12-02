@@ -29,10 +29,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [1. Scalable alignment](#1-scalable-alignment) | 57 | 0 | 0 | 0 | 57 |
 | [2. Statistical alignment](#2-statistical-alignment) | 75 | 0 | 0 | 0 | 75 |
 | [3. Heuristic alignment](#3-heuristic-alignment) | 132 | 0 | 0 | 0 | 132 |
-| [4. Alignment optimization](#4-alignment-optimization) | 78 | 0 | 0 | 0 | 78 |
-| [5. Alignment quality](#5-alignment-quality) | 42 | 0 | 0 | 0 | 42 |
+| [4. Alignment optimization](#4-alignment-optimization) | 80 | 0 | 0 | 0 | 80 |
+| [5. Alignment quality](#5-alignment-quality) | 45 | 0 | 0 | 0 | 45 |
 | [6. General and specialized alignment](#6-general-and-specialized-alignment) | 44 | 0 | 0 | 0 | 44 |
-| **All** | **428** | **0** | **0** | **0** | **428** |
+| **All** | **433** | **0** | **0** | **0** | **433** |
 
 <!-- END catalog:summary -->
 
@@ -348,6 +348,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Gusfield (1993), [Efficient Methods for Multiple Sequence Alignment with Guaranteed Error Bounds](https://doi.org/10.1007/BF02460299)
 - [ ] Kececioglu (1993), [The Maximum Weight Trace Problem in Multiple Sequence Alignment](https://doi.org/10.1007/BFb0029800)
 - [ ] ★ Wang, Jiang (1994), [On the Complexity of Multiple Sequence Alignment](https://doi.org/10.1089/cmb.1994.1.337)
+- [ ] Gusfield, Balasubramanian, Naor (1994), [Parametric optimization of sequence alignment](https://doi.org/10.1007/bf01185430)
 - [ ] Gupta, Kececioglu, Schäffer (1995), [Improving the Practical Space and Time Efficiency of the Shortest-Paths Approach to Sum-of-Pairs Multiple Sequence Alignment](https://doi.org/10.1089/cmb.1995.2.459)
 - [ ] Gupta, Kececioglu, Schäffer (1995), [Making the shortest-paths approach to sum-of-pairs multiple sequence alignment more space efficient in practice](https://doi.org/10.1007/3-540-60044-2_39)
 - [ ] Gusfield, Stelling (1996), [Parametric and inverse-parametric sequence alignment with XPARAL](https://doi.org/10.1016/s0076-6879(96)66030-3)
@@ -401,6 +402,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Chien et al. (2022), [Traceback Memory Reduction for Three-Sequence Alignment Algorithm with Affine Gap Models](https://doi.org/10.23919/apsipaasc55919.2022.9980113)
 - [ ] Caucchiolo, Cicalese (2023), [Hardness and approximation of multiple sequence alignment with column score](https://doi.org/10.1016/j.tcs.2022.12.033)
 - [ ] Marco-Sola et al. (2023), [Optimal Gap-Affine Alignment in O(s) Space](https://doi.org/10.1093/bioinformatics/btad074)
+- [ ] Zaharias, Smirnov, Warnow (2023), [Large-Scale Multiple Sequence Alignment and the Maximum Weight Trace Alignment Merging Problem](https://doi.org/10.1109/tcbb.2022.3191848)
 - [ ] Soiffer et al. (2025), [Improved Lower Bounds on the Expected Length of Longest Common Subsequences](https://doi.org/10.1109/ISIT63088.2025.11195592)
 - [ ] Wang, Ino (2026), [RAM-MSA: an anytime memory-bounded method for exact multiple sequence alignment using path finding](https://doi.org/10.1093/bioadv/vbag170)
 - [ ] Kanazawa et al. (2026), [Structure-Informed Multiple Sequence Alignment: A Formal Model and Hardness Results](https://arxiv.org/abs/2606.02408)
@@ -421,6 +423,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Misof, Misof (2009), [A Monte Carlo Approach Successfully Identifies Randomness in Multiple Sequence Alignments: A More Objective Means of Data Exclusion](https://doi.org/10.1093/sysbio/syp006)
 - [ ] Landan, Graur (2009), [Characterization of pairwise and multiple sequence alignment errors](https://doi.org/10.1016/j.gene.2008.05.016)
 - [ ] Capella-Gutiérrez, Silla-Martínez, Gabaldón (2009), [trimAl: A Tool for Automated Alignment Trimming in Large-Scale Phylogenetic Analyses](https://doi.org/10.1093/bioinformatics/btp348)
+- [ ] Liu et al. (2009), [Barking Up The Wrong Treelength: The Impact of Gap Penalty on Alignment and Tree Accuracy](https://doi.org/10.1109/tcbb.2008.63)
 - [ ] Penn et al. (2010), [An Alignment Confidence Score Capturing Robustness to Guide Tree Uncertainty](https://doi.org/10.1093/molbev/msq066)
 - [ ] Criscuolo, Gribaldo (2010), [BMGE (Block Mapping and Gathering with Entropy): A New Software for Selection of Phylogenetic Informative Regions from Multiple Sequence Alignments](https://doi.org/10.1186/1471-2148-10-210)
 - [ ] Dickson et al. (2010), [Identifying and Seeing beyond Multiple Sequence Alignment Errors Using Intra-Molecular Protein Covariation](https://doi.org/10.1371/journal.pone.0011082)
@@ -429,6 +432,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Mirarab, Warnow (2011), [FastSP: Linear Time Calculation of Alignment Accuracy](https://doi.org/10.1093/bioinformatics/btr553)
 - [ ] Nguyen, Klaere, von Haeseler (2011), [MISFITS: Evaluating the Goodness of Fit between a Phylogenetic Model and an Alignment](https://doi.org/10.1093/molbev/msq180)
 - [ ] Kim, Ma (2011), [PSAR: measuring multiple sequence alignment reliability by probabilistic sampling](https://doi.org/10.1093/nar/gkr334)
+- [ ] Wang et al. (2011), [The Impact of Multiple Protein Sequence Alignment on Phylogenetic Estimation](https://doi.org/10.1109/tcbb.2009.68)
 - [ ] Wu, Chatterji, Eisen (2012), [Accounting for Alignment Uncertainty in Phylogenomics](https://doi.org/10.1371/journal.pone.0030288)
 - [ ] Blackburne, Whelan (2012), [Measuring the Distance Between Multiple Sequence Alignments](https://doi.org/10.1093/bioinformatics/btr701)
 - [ ] Kececioglu, DeBlasio (2013), [Accuracy Estimation and Parameter Advising for Protein Multiple Sequence Alignment](https://doi.org/10.1089/cmb.2013.0007)
@@ -448,6 +452,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Wright (2020), [RNAconTest: comparing tools for noncoding RNA multiple sequence alignment based on structural consistency](https://doi.org/10.1261/rna.073015.119)
 - [ ] Perera, Wannige (2021), [A hybrid algorithm for identifying partially conserved regions in multiple sequence alignment](https://doi.org/10.1080/1206212x.2019.1628468)
 - [ ] Zhang et al. (2021), [TAPER: Pinpointing errors in multiple sequence alignments despite varying rates of evolution](https://doi.org/10.1111/2041-210x.13696)
+- [ ] Warnow (2021), [Revisiting Evaluation of Multiple Sequence Alignment Methods](https://doi.org/10.1007/978-1-0716-1036-7_17)
 - [ ] Serok et al. (2026), [A deep learning–based score to evaluate multiple sequence alignments](https://doi.org/10.1093/molbev/msag173)
 
 ### 6. General and specialized alignment
