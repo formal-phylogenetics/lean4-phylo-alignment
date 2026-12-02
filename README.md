@@ -27,12 +27,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Scalable alignment](#1-scalable-alignment) | 54 | 0 | 0 | 0 | 54 |
-| [2. Statistical alignment](#2-statistical-alignment) | 75 | 0 | 0 | 0 | 75 |
+| [2. Statistical alignment](#2-statistical-alignment) | 76 | 0 | 0 | 0 | 76 |
 | [3. Heuristic alignment](#3-heuristic-alignment) | 132 | 0 | 0 | 0 | 132 |
 | [4. Alignment optimization](#4-alignment-optimization) | 78 | 0 | 0 | 0 | 78 |
 | [5. Alignment quality](#5-alignment-quality) | 39 | 0 | 0 | 0 | 39 |
 | [6. General and specialized alignment](#6-general-and-specialized-alignment) | 44 | 0 | 0 | 0 | 44 |
-| **All** | **422** | **0** | **0** | **0** | **422** |
+| **All** | **423** | **0** | **0** | **0** | **423** |
 
 <!-- END catalog:summary -->
 
@@ -178,6 +178,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Ashkenazy et al. (2017), [SpartaABC: a web server to simulate sequences with indel parameters inferred using an approximate Bayesian computation algorithm](https://doi.org/10.1093/nar/gkx322)
 - [ ] Maiolo et al. (2018), [Progressive Multiple Sequence Alignment with Indel Evolution](https://doi.org/10.1186/s12859-018-2357-1)
 - [ ] Ashkenazy et al. (2019), [Multiple Sequence Alignment Averaging Improves Phylogeny Reconstruction](https://doi.org/10.1093/sysbio/syy036)
+- [ ] Nute, Saleh, Warnow (2019), [Evaluating Statistical Multiple Sequence Alignment in Comparison to Other Alignment Methods on Protein Data Sets](https://doi.org/10.1093/sysbio/syy068)
 - [ ] Holmes (2020), [A Model of Indel Evolution by Finite-State, Continuous-Time Machines](https://doi.org/10.1534/genetics.120.303630)
 - [ ] Maiolo et al. (2020), [Accelerating phylogeny-aware alignment with indel evolution using short time Fourier transform](https://doi.org/10.1093/nargab/lqaa092)
 - [ ] Frith (2020), [How sequence alignment scores correspond to probability models](https://doi.org/10.1093/bioinformatics/btz576)

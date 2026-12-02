@@ -1612,9 +1612,22 @@ root = "Ashkenazy2019"
 status = "todo"
 
 [[paper]]
-id = "holmes2020"
+id = "nute2019"
 family = 2
 order = 69
+authors = "Nute, Saleh, Warnow"
+year = "2019"
+title = "Evaluating Statistical Multiple Sequence Alignment in Comparison to Other Alignment Methods on Protein Data Sets"
+url = "https://doi.org/10.1093/sysbio/syy068"
+kind = "evaluation"
+root = "Nute2019"
+status = "todo"
+builds_on = ["bali-phy", "fastsp"]
+
+[[paper]]
+id = "holmes2020"
+family = 2
+order = 70
 authors = "Holmes"
 year = "2020"
 title = "A Model of Indel Evolution by Finite-State, Continuous-Time Machines"
@@ -1626,7 +1639,7 @@ status = "todo"
 [[paper]]
 id = "maiolo2020"
 family = 2
-order = 70
+order = 71
 authors = "Maiolo et al."
 year = "2020"
 title = "Accelerating phylogeny-aware alignment with indel evolution using short time Fourier transform"
@@ -1638,7 +1651,7 @@ status = "todo"
 [[paper]]
 id = "frith2020"
 family = 2
-order = 71
+order = 72
 authors = "Frith"
 year = "2020"
 title = "How sequence alignment scores correspond to probability models"
@@ -1650,7 +1663,7 @@ status = "todo"
 [[paper]]
 id = "loewenthal2021"
 family = 2
-order = 72
+order = 73
 authors = "Loewenthal et al."
 year = "2021"
 title = "A Probabilistic Model for Indel Evolution: Differentiating Insertions from Deletions"
@@ -1662,7 +1675,7 @@ status = "todo"
 [[paper]]
 id = "bali-phy3"
 family = 2
-order = 73
+order = 74
 short = "BAli-Phy 3"
 authors = "Redelings"
 year = "2021"
@@ -1676,7 +1689,7 @@ builds_on = ["bali-phy"]
 [[paper]]
 id = "propip"
 family = 2
-order = 74
+order = 75
 short = "ProPIP"
 authors = "Maiolo et al."
 year = "2021"
@@ -1690,7 +1703,7 @@ builds_on = ["maiolo2018"]
 [[paper]]
 id = "demaio2021"
 family = 2
-order = 75
+order = 76
 authors = "De Maio"
 year = "2021"
 title = "The Cumulative Indel Model: Fast and Accurate Statistical Evolutionary Alignment"
