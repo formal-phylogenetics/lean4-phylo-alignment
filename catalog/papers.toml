@@ -15,10 +15,11 @@
 #   order       its place in the family, by year
 #   short       the method's name, when it has one
 #   kind        "theory" (an identifiability, consistency, complexity or characterization theorem),
-#               "theory+algorithm", "theory+method", "method", "evaluation" (a study of methods on
-#               data, with definitions or claims worth formalizing), "method+evaluation",
-#               "theory+evaluation", or "survey" (a synthesis of a field or a problem: its results,
-#               methods and open questions)
+#               "theory+algorithm", "theory+method", "method", "empirical" (a study of methods on
+#               data, with definitions or claims worth formalizing), "method+empirical",
+#               "theory+empirical", "survey" (a synthesis of a field or a problem: its results,
+#               methods and open questions), or "thesis" (a doctoral or master's thesis whose
+#               results are in no paper of the catalogs)
 #   root        the Lean package, the root of its code and, by default, the paper's name: the
 #               method's name, otherwise first author and year (lean4-phylogenetics'
 #               docs/CONVENTIONS.md, Section 2)
@@ -4172,7 +4173,7 @@ authors = "Liu, Warnow"
 year = "2012"
 title = "Treelength Optimization for Phylogeny Estimation"
 url = "https://doi.org/10.1371/journal.pone.0033104"
-kind = "method+evaluation"
+kind = "method+empirical"
 root = "Liu2012"
 status = "todo"
 
@@ -4502,7 +4503,7 @@ authors = "Nelesen et al."
 year = "2008"
 title = "The Effect of the Guide Tree on Multiple Sequence Alignments and Subsequent Phylogenetic Analyses"
 url = "https://doi.org/10.1142/9789812776136_0004"
-kind = "evaluation"
+kind = "empirical"
 root = "Nelesen2008"
 status = "todo"
 
@@ -4552,7 +4553,7 @@ authors = "Liu et al."
 year = "2009"
 title = "Barking Up The Wrong Treelength: The Impact of Gap Penalty on Alignment and Tree Accuracy"
 url = "https://doi.org/10.1109/tcbb.2008.63"
-kind = "evaluation"
+kind = "empirical"
 root = "Liu2009"
 status = "todo"
 
@@ -4665,7 +4666,7 @@ authors = "Wang et al."
 year = "2011"
 title = "The Impact of Multiple Protein Sequence Alignment on Phylogenetic Estimation"
 url = "https://doi.org/10.1109/tcbb.2009.68"
-kind = "evaluation"
+kind = "empirical"
 root = "Wang2011"
 status = "todo"
 
@@ -4790,7 +4791,7 @@ authors = "Boyce, Sievers, Higgins"
 year = "2015"
 title = "Instability in Progressive Multiple Sequence Alignment Algorithms"
 url = "https://doi.org/10.1186/s13015-015-0057-1"
-kind = "theory+evaluation"
+kind = "theory+empirical"
 root = "Boyce2015"
 status = "todo"
 
@@ -4839,7 +4840,7 @@ authors = "Nute, Saleh, Warnow"
 year = "2019"
 title = "Evaluating Statistical Multiple Sequence Alignment in Comparison to Other Alignment Methods on Protein Data Sets"
 url = "https://doi.org/10.1093/sysbio/syy068"
-kind = "evaluation"
+kind = "empirical"
 root = "Nute2019"
 status = "todo"
 builds_on = ["bali-phy", "fastsp"]
